@@ -1,13 +1,10 @@
 {
   "actions": [
-    "refresh_dispatched:full",
-    "rerun:bottom_turn.yml:46050090573",
-    "rerun:cloud_refresh.yml:46076955240",
     "rerun:intraday_alert.yml:46084974505",
-    "rerun:report.yml:46072788602",
-    "rerun:us_close_finalize.yml:46103087758"
+    "rerun:us_close_finalize.yml:46103087758",
+    "rerun:weekend_evolution.yml:46127418590"
   ],
-  "checked_at": "2026-11-28T07:48:33.748541+00:00",
+  "checked_at": "2026-11-28T20:02:10.763203+00:00",
   "checks_failed": [],
   "critical": [
     "calendar_coverage_under_35_days",
@@ -18,12 +15,12 @@
     "persistent:workflow_failed:rotation_refresh.yml",
     "persistent:workflow_failed:us_close_finalize.yml",
     "persistent:workflow_failed:weekend_evolution.yml",
-    "workflow_failed:rotation_refresh.yml",
-    "workflow_failed:weekend_evolution.yml"
+    "workflow_failed:bottom_turn.yml",
+    "workflow_failed:cloud_refresh.yml",
+    "workflow_failed:report.yml",
+    "workflow_failed:rotation_refresh.yml"
   ],
-  "dispatches": [
-    "2026-11-28T07:48:33.748541+00:00"
-  ],
+  "dispatches": [],
   "escalated": [
     "calendar_coverage_under_35_days",
     "persistent:workflow_failed:bottom_turn.yml",
@@ -33,13 +30,14 @@
     "persistent:workflow_failed:rotation_refresh.yml",
     "persistent:workflow_failed:us_close_finalize.yml",
     "persistent:workflow_failed:weekend_evolution.yml",
-    "workflow_failed:rotation_refresh.yml",
-    "workflow_failed:weekend_evolution.yml"
+    "workflow_failed:bottom_turn.yml",
+    "workflow_failed:cloud_refresh.yml",
+    "workflow_failed:report.yml",
+    "workflow_failed:rotation_refresh.yml"
   ],
   "external_messages": 0,
   "first_seen": {
     "calendar_coverage_under_35_days": "2026-11-27T05:02:35.084630+00:00",
-    "market_unscreened:美股": "2026-11-28T07:48:33.748541+00:00",
     "refresh_step_failed:astra_backtest": "2026-11-27T23:27:08.147488+00:00",
     "refresh_step_failed:free_observations": "2026-11-27T23:27:08.147488+00:00",
     "workflow_failed:bottom_turn.yml": "2026-11-18T18:51:30.188179+00:00",
@@ -53,7 +51,6 @@
   "issue_sync": "updated",
   "issues": [
     "calendar_coverage_under_35_days",
-    "market_unscreened:美股",
     "refresh_step_failed:astra_backtest",
     "refresh_step_failed:free_observations",
     "workflow_failed:bottom_turn.yml",
@@ -72,9 +69,6 @@
     ],
     "escalate": [
       "calendar_coverage_under_35_days"
-    ],
-    "refresh": [
-      "market_unscreened:美股"
     ],
     "rerun": [
       "workflow_failed:bottom_turn.yml",
