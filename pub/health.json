@@ -1,10 +1,10 @@
 {
   "actions": [
-    "refresh_dispatched:full",
-    "rerun:us_close_finalize.yml:46216578293",
-    "rerun:weekend_evolution.yml:46243010546"
+    "rerun:intraday_alert.yml:46358588525",
+    "rerun:us_close_finalize.yml:46343823013",
+    "rerun:weekend_evolution.yml:46310522342"
   ],
-  "checked_at": "2026-11-29T20:30:40.536656+00:00",
+  "checked_at": "2026-11-30T08:20:40.248322+00:00",
   "checks_failed": [],
   "critical": [
     "calendar_coverage_under_35_days",
@@ -17,13 +17,10 @@
     "persistent:workflow_failed:weekend_evolution.yml",
     "workflow_failed:bottom_turn.yml",
     "workflow_failed:cloud_refresh.yml",
-    "workflow_failed:intraday_alert.yml",
     "workflow_failed:report.yml",
     "workflow_failed:rotation_refresh.yml"
   ],
-  "dispatches": [
-    "2026-11-29T20:30:40.536656+00:00"
-  ],
+  "dispatches": [],
   "escalated": [
     "calendar_coverage_under_35_days",
     "persistent:workflow_failed:bottom_turn.yml",
@@ -35,21 +32,12 @@
     "persistent:workflow_failed:weekend_evolution.yml",
     "workflow_failed:bottom_turn.yml",
     "workflow_failed:cloud_refresh.yml",
-    "workflow_failed:intraday_alert.yml",
     "workflow_failed:report.yml",
-    "workflow_failed:rotation_refresh.yml",
-    "persistent:refresh_step_failed:astra_backtest",
-    "persistent:refresh_step_failed:free_observations"
+    "workflow_failed:rotation_refresh.yml"
   ],
   "external_messages": 0,
   "first_seen": {
     "calendar_coverage_under_35_days": "2026-11-27T05:02:35.084630+00:00",
-    "muse_exchange_behind": "2026-11-29T20:30:40.536656+00:00",
-    "refresh_step_failed:astra_backtest": "2026-11-27T23:27:08.147488+00:00",
-    "refresh_step_failed:free_observations": "2026-11-27T23:27:08.147488+00:00",
-    "refresh_step_failed:muse_directive": "2026-11-29T20:30:40.536656+00:00",
-    "refresh_step_failed:muse_screening": "2026-11-29T20:30:40.536656+00:00",
-    "refresh_step_failed:strategy_board": "2026-11-29T20:30:40.536656+00:00",
     "workflow_failed:bottom_turn.yml": "2026-11-18T18:51:30.188179+00:00",
     "workflow_failed:cloud_refresh.yml": "2026-11-19T01:13:14.240420+00:00",
     "workflow_failed:intraday_alert.yml": "2026-11-19T01:13:14.240420+00:00",
@@ -61,12 +49,6 @@
   "issue_sync": "updated",
   "issues": [
     "calendar_coverage_under_35_days",
-    "muse_exchange_behind",
-    "refresh_step_failed:astra_backtest",
-    "refresh_step_failed:free_observations",
-    "refresh_step_failed:muse_directive",
-    "refresh_step_failed:muse_screening",
-    "refresh_step_failed:strategy_board",
     "workflow_failed:bottom_turn.yml",
     "workflow_failed:cloud_refresh.yml",
     "workflow_failed:intraday_alert.yml",
@@ -77,18 +59,8 @@
   ],
   "model_calls": 0,
   "plan": {
-    "degraded": [
-      "refresh_step_failed:astra_backtest",
-      "refresh_step_failed:free_observations",
-      "refresh_step_failed:muse_directive",
-      "refresh_step_failed:muse_screening"
-    ],
     "escalate": [
       "calendar_coverage_under_35_days"
-    ],
-    "refresh": [
-      "muse_exchange_behind",
-      "refresh_step_failed:strategy_board"
     ],
     "rerun": [
       "workflow_failed:bottom_turn.yml",
@@ -103,6 +75,7 @@
   "status": "escalated",
   "version": "v88-self-heal-v1",
   "warnings": [
+    "primary_quote_coverage_partial:validated_subset_only",
     "repository_over_5GiB:v88-daily-report"
   ]
 }
