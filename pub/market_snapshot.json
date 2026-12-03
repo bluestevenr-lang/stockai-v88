@@ -1,212 +1,213 @@
 {
  "schema_version": "v88.snapshot.public/1.0",
- "snapshot_id": "snap-dc892cf895216bd6",
- "generated_at": "2026-12-03 07:25",
+ "snapshot_id": "snap-583ce0b735d31eef",
+ "generated_at": "2026-12-03 17:21",
  "private_redacted": true,
  "selection_authority": "market_context_only; no stock recommendation authority",
  "markets": {
   "美股": {
    "indices": [
     {
-     "vs_ma20": 0.36,
-     "vol_ratio": 0.88,
-     "vs_ma60": -2.45,
-     "chg20d": -2.22,
      "symbol": "^GSPC",
-     "chg1d": -0.04,
+     "vs_ma60": -2.45,
      "chg5d": 2.78,
-     "name": "标普500",
      "last": 7401.26,
-     "trend": "🔄 震荡偏强"
+     "vs_ma20": 0.36,
+     "chg20d": -2.22,
+     "vol_ratio": 0.95,
+     "trend": "🔄 震荡偏强",
+     "name": "标普500",
+     "chg1d": -0.04
     },
     {
-     "vs_ma20": 0.73,
-     "vol_ratio": 0.93,
-     "vs_ma60": -4.67,
-     "chg20d": -2.69,
      "symbol": "^IXIC",
-     "chg1d": -0.45,
+     "vs_ma60": -4.67,
      "chg5d": 4.03,
-     "name": "纳斯达克",
      "last": 24689.01,
-     "trend": "🔄 震荡偏强"
+     "vs_ma20": 0.73,
+     "chg20d": -2.69,
+     "vol_ratio": 0.94,
+     "trend": "🔄 震荡偏强",
+     "name": "纳斯达克",
+     "chg1d": -0.45
     },
     {
-     "vs_ma20": 0.38,
-     "vol_ratio": 0.84,
-     "vs_ma60": -0.66,
-     "chg20d": -1.02,
      "symbol": "^DJI",
-     "chg1d": 0.63,
+     "vs_ma60": -0.66,
      "chg5d": 2.48,
-     "name": "道琼斯",
      "last": 51257.32,
-     "trend": "🔄 震荡偏强"
+     "vs_ma20": 0.38,
+     "chg20d": -1.02,
+     "vol_ratio": 0.84,
+     "trend": "🔄 震荡偏强",
+     "name": "道琼斯",
+     "chg1d": 0.63
     }
    ],
    "sectors": [
     {
-     "vs_ma20": -0.27,
-     "vol_ratio": 0.79,
-     "vs_ma60": -9.74,
-     "chg20d": -7.05,
      "symbol": "XLK",
-     "chg1d": -0.89,
+     "vs_ma60": -9.74,
      "chg5d": 4.44,
-     "name": "科技",
-     "last": 164.07,
      "heat": 46,
-     "trend": "📉 空头排列"
-    },
-    {
-     "vs_ma20": 4.01,
-     "vol_ratio": 0.71,
-     "vs_ma60": 1.83,
-     "chg20d": 9.0,
-     "symbol": "XLC",
-     "chg1d": -0.29,
-     "chg5d": 5.86,
-     "name": "通信",
-     "last": 110.57,
-     "heat": 52,
-     "trend": "🔄 震荡偏强"
-    },
-    {
-     "vs_ma20": 2.03,
-     "vol_ratio": 0.81,
-     "vs_ma60": 5.86,
-     "chg20d": 3.43,
-     "symbol": "XLY",
-     "chg1d": -0.04,
-     "chg5d": 3.09,
-     "name": "可选消费",
-     "last": 121.36,
-     "heat": 49,
-     "trend": "📈 多头排列"
-    },
-    {
-     "vs_ma20": 0.39,
-     "vol_ratio": 0.87,
-     "vs_ma60": 5.66,
-     "chg20d": 3.06,
-     "symbol": "XLP",
-     "chg1d": 1.27,
-     "chg5d": -0.23,
-     "name": "必选消费",
-     "last": 91.67,
-     "heat": 44,
-     "trend": "📈 多头排列"
-    },
-    {
-     "vs_ma20": 0.03,
-     "vol_ratio": 0.74,
-     "vs_ma60": 2.18,
-     "chg20d": 0.03,
-     "symbol": "XLF",
-     "chg1d": 0.65,
-     "chg5d": 1.96,
-     "name": "金融",
-     "last": 57.21,
-     "heat": 42,
-     "trend": "📈 多头排列"
-    },
-    {
-     "vs_ma20": -0.39,
-     "vol_ratio": 0.9,
-     "vs_ma60": 4.08,
-     "chg20d": -0.1,
-     "symbol": "XLV",
-     "chg1d": 1.69,
-     "chg5d": -0.48,
-     "name": "医疗",
-     "last": 183.84,
-     "heat": 44,
-     "trend": "🔄 震荡偏弱"
-    },
-    {
-     "vs_ma20": 2.22,
-     "vol_ratio": 0.71,
-     "vs_ma60": -1.05,
-     "chg20d": -4.56,
-     "symbol": "XLE",
-     "chg1d": 0.87,
-     "chg5d": 5.28,
-     "name": "能源",
-     "last": 63.64,
-     "heat": 45,
-     "trend": "🔄 震荡偏强"
-    },
-    {
-     "vs_ma20": 3.11,
-     "vol_ratio": 0.91,
-     "vs_ma60": 1.84,
-     "chg20d": -0.26,
-     "symbol": "XLI",
-     "chg1d": 0.51,
-     "chg5d": 5.74,
-     "name": "工业",
-     "last": 170.88,
-     "heat": 57,
-     "trend": "🔄 震荡偏强"
-    },
-    {
-     "vs_ma20": 0.06,
-     "vol_ratio": 0.88,
-     "vs_ma60": 1.46,
-     "chg20d": -1.96,
-     "symbol": "XLB",
-     "chg1d": -0.27,
-     "chg5d": 2.77,
-     "name": "材料",
-     "last": 51.56,
-     "heat": 49,
-     "trend": "📈 多头排列"
-    },
-    {
-     "vs_ma20": 2.06,
-     "vol_ratio": 0.77,
-     "vs_ma60": 5.6,
-     "chg20d": 2.49,
-     "symbol": "XLU",
-     "chg1d": 1.39,
-     "chg5d": 2.53,
-     "name": "公用事业",
-     "last": 44.5,
-     "heat": 45,
-     "trend": "📈 多头排列"
-    },
-    {
+     "last": 164.07,
      "vs_ma20": -0.27,
-     "vol_ratio": 0.98,
-     "vs_ma60": 2.59,
-     "chg20d": 0.27,
+     "chg20d": -7.05,
+     "vol_ratio": 0.79,
+     "trend": "📉 空头排列",
+     "name": "科技",
+     "chg1d": -0.89
+    },
+    {
+     "symbol": "XLC",
+     "vs_ma60": 1.83,
+     "chg5d": 5.86,
+     "heat": 52,
+     "last": 110.57,
+     "vs_ma20": 4.01,
+     "chg20d": 9.0,
+     "vol_ratio": 0.71,
+     "trend": "🔄 震荡偏强",
+     "name": "通信",
+     "chg1d": -0.29
+    },
+    {
+     "symbol": "XLY",
+     "vs_ma60": 5.86,
+     "chg5d": 3.09,
+     "heat": 49,
+     "last": 121.36,
+     "vs_ma20": 2.03,
+     "chg20d": 3.43,
+     "vol_ratio": 0.81,
+     "trend": "📈 多头排列",
+     "name": "可选消费",
+     "chg1d": -0.04
+    },
+    {
+     "symbol": "XLP",
+     "vs_ma60": 5.66,
+     "chg5d": -0.23,
+     "heat": 45,
+     "last": 91.67,
+     "vs_ma20": 0.39,
+     "chg20d": 3.06,
+     "vol_ratio": 0.88,
+     "trend": "📈 多头排列",
+     "name": "必选消费",
+     "chg1d": 1.27
+    },
+    {
+     "symbol": "XLF",
+     "vs_ma60": 2.18,
+     "chg5d": 1.96,
+     "heat": 42,
+     "last": 57.21,
+     "vs_ma20": 0.03,
+     "chg20d": 0.03,
+     "vol_ratio": 0.74,
+     "trend": "📈 多头排列",
+     "name": "金融",
+     "chg1d": 0.65
+    },
+    {
+     "symbol": "XLV",
+     "vs_ma60": 4.08,
+     "chg5d": -0.48,
+     "heat": 44,
+     "last": 183.84,
+     "vs_ma20": -0.39,
+     "chg20d": -0.1,
+     "vol_ratio": 0.9,
+     "trend": "🔄 震荡偏弱",
+     "name": "医疗",
+     "chg1d": 1.69
+    },
+    {
+     "symbol": "XLE",
+     "vs_ma60": -1.05,
+     "chg5d": 5.28,
+     "heat": 45,
+     "last": 63.64,
+     "vs_ma20": 2.22,
+     "chg20d": -4.56,
+     "vol_ratio": 0.71,
+     "trend": "🔄 震荡偏强",
+     "name": "能源",
+     "chg1d": 0.87
+    },
+    {
+     "symbol": "XLI",
+     "vs_ma60": 1.84,
+     "chg5d": 5.74,
+     "heat": 57,
+     "last": 170.88,
+     "vs_ma20": 3.11,
+     "chg20d": -0.26,
+     "vol_ratio": 0.91,
+     "trend": "🔄 震荡偏强",
+     "name": "工业",
+     "chg1d": 0.51
+    },
+    {
+     "symbol": "XLB",
+     "vs_ma60": 1.46,
+     "chg5d": 2.77,
+     "heat": 49,
+     "last": 51.56,
+     "vs_ma20": 0.06,
+     "chg20d": -1.96,
+     "vol_ratio": 0.88,
+     "trend": "📈 多头排列",
+     "name": "材料",
+     "chg1d": -0.27
+    },
+    {
+     "symbol": "XLU",
+     "vs_ma60": 5.6,
+     "chg5d": 2.53,
+     "heat": 45,
+     "last": 44.5,
+     "vs_ma20": 2.06,
+     "chg20d": 2.49,
+     "vol_ratio": 0.77,
+     "trend": "📈 多头排列",
+     "name": "公用事业",
+     "chg1d": 1.39
+    },
+    {
      "symbol": "XLRE",
-     "chg1d": 0.53,
+     "vs_ma60": 2.59,
      "chg5d": 0.76,
-     "name": "房地产",
-     "last": 43.79,
      "heat": 50,
-     "trend": "🔄 震荡偏弱"
+     "last": 43.79,
+     "vs_ma20": -0.27,
+     "chg20d": 0.27,
+     "vol_ratio": 0.98,
+     "trend": "🔄 震荡偏弱",
+     "name": "房地产",
+     "chg1d": 0.53
     }
    ],
    "temperature": {
-    "temp": 60,
-    "momentum": 81,
+    "vol_heat": 37,
+    "temp": 61,
     "label": "🟢 偏暖",
     "breadth": 73,
-    "vol_heat": 32,
-    "verdict": "🟡 中性震荡·跟随主线轮动",
-    "trend": 50
+    "momentum": 81,
+    "trend": 50,
+    "verdict": "🟡 中性震荡·跟随主线轮动"
    },
    "turn_risk": {
-    "text": "顶部转向风险 低(12/100) ｜ 底部转机信号 低(0/100)｜顶部特征0/7·底部特征0/7",
-    "bottom_opp": 0,
     "ver": "v2",
+    "bottom_opp": 35,
+    "text": "顶部转向风险 低(12/100) ｜ 底部转机信号 中(35/100)｜顶部特征0/7·底部特征1/7",
     "top_risk": 12
    },
    "l3": {
-    "stage": "震荡整理",
     "name": "标普500",
+    "stage": "震荡整理",
+    "action": "观察",
     "probs": [
      [
       "2周",
@@ -228,8 +229,281 @@
       "32周",
       56
      ]
-    ],
-    "action": "观察"
+    ]
+   }
+  },
+  "A股": {
+   "indices": [
+    {
+     "symbol": "000001.SS",
+     "vs_ma60": -1.92,
+     "chg5d": 5.38,
+     "last": 3664.02,
+     "vs_ma20": 1.58,
+     "chg20d": -0.7,
+     "vol_ratio": 3.98,
+     "trend": "🔄 震荡偏强",
+     "name": "上证指数",
+     "chg1d": -0.1
+    },
+    {
+     "symbol": "399001.SZ",
+     "vs_ma60": -7.62,
+     "chg5d": 9.43,
+     "last": 11035.2,
+     "vs_ma20": 2.15,
+     "chg20d": -3.8,
+     "vol_ratio": 3.83,
+     "trend": "🔄 震荡偏强",
+     "name": "深证成指",
+     "chg1d": -0.25
+    }
+   ],
+   "sectors": [
+    {
+     "symbol": "512760.SS",
+     "vs_ma60": -2.46,
+     "chg5d": 17.52,
+     "heat": 88,
+     "last": 0.9,
+     "vs_ma20": 7.52,
+     "chg20d": 8.05,
+     "vol_ratio": 1.0,
+     "trend": "🔄 震荡偏强",
+     "name": "半导体芯片",
+     "chg1d": 0.22
+    },
+    {
+     "symbol": "515030.SS",
+     "vs_ma60": -9.11,
+     "chg5d": 7.39,
+     "heat": 66,
+     "last": 1.25,
+     "vs_ma20": -1.93,
+     "chg20d": -7.89,
+     "vol_ratio": 1.11,
+     "trend": "📉 空头排列",
+     "name": "新能源车",
+     "chg1d": -0.71
+    },
+    {
+     "symbol": "512690.SS",
+     "vs_ma60": 5.24,
+     "chg5d": 2.99,
+     "heat": 55,
+     "last": 0.45,
+     "vs_ma20": 1.95,
+     "chg20d": 0.67,
+     "vol_ratio": 0.99,
+     "trend": "📈 多头排列",
+     "name": "白酒",
+     "chg1d": 2.05
+    },
+    {
+     "symbol": "512010.SS",
+     "vs_ma60": 0.94,
+     "chg5d": 1.87,
+     "heat": 51,
+     "last": 0.38,
+     "vs_ma20": -0.18,
+     "chg20d": -1.8,
+     "vol_ratio": 0.97,
+     "trend": "🔄 震荡偏弱",
+     "name": "医药",
+     "chg1d": -0.26
+    },
+    {
+     "symbol": "512880.SS",
+     "vs_ma60": -4.29,
+     "chg5d": 2.41,
+     "heat": 71,
+     "last": 0.98,
+     "vs_ma20": -0.97,
+     "chg20d": -4.31,
+     "vol_ratio": 1.4,
+     "trend": "📉 空头排列",
+     "name": "证券",
+     "chg1d": -0.81
+    },
+    {
+     "symbol": "512800.SS",
+     "vs_ma60": 3.25,
+     "chg5d": -2.28,
+     "heat": 44,
+     "last": 0.9,
+     "vs_ma20": -0.45,
+     "chg20d": 2.97,
+     "vol_ratio": 0.96,
+     "trend": "🔄 震荡偏弱",
+     "name": "银行",
+     "chg1d": -0.66
+    },
+    {
+     "symbol": "512400.SS",
+     "vs_ma60": -12.12,
+     "chg5d": 10.63,
+     "heat": 66,
+     "last": 1.34,
+     "vs_ma20": -0.12,
+     "chg20d": -8.65,
+     "vol_ratio": 0.97,
+     "trend": "📉 空头排列",
+     "name": "有色金属",
+     "chg1d": -0.07
+    },
+    {
+     "symbol": "512660.SS",
+     "vs_ma60": -6.23,
+     "chg5d": 11.01,
+     "heat": 78,
+     "last": 0.99,
+     "vs_ma20": 2.05,
+     "chg20d": -4.73,
+     "vol_ratio": 1.18,
+     "trend": "🔄 震荡偏强",
+     "name": "军工",
+     "chg1d": 2.07
+    },
+    {
+     "symbol": "515220.SS",
+     "vs_ma60": -7.01,
+     "chg5d": 1.33,
+     "heat": 50,
+     "last": 1.14,
+     "vs_ma20": -1.89,
+     "chg20d": -5.45,
+     "vol_ratio": 1.0,
+     "trend": "📉 空头排列",
+     "name": "煤炭",
+     "chg1d": -1.29
+    }
+   ],
+   "temperature": {
+    "vol_heat": 100,
+    "temp": 59,
+    "label": "🟡 中性",
+    "breadth": 33,
+    "momentum": 100,
+    "trend": 50,
+    "verdict": "🟡 中性震荡·跟随主线轮动"
+   },
+   "turn_risk": {
+    "ver": "v2",
+    "bottom_opp": 35,
+    "text": "顶部转向风险 低(0/100) ｜ 底部转机信号 中(35/100)｜顶部特征0/7·底部特征1/7",
+    "top_risk": 0
+   },
+   "l3": {
+    "name": "上证指数",
+    "stage": "启动确认",
+    "action": "观察",
+    "probs": [
+     [
+      "2周",
+      66
+     ],
+     [
+      "4周",
+      59
+     ],
+     [
+      "8周",
+      54
+     ],
+     [
+      "16周",
+      46
+     ],
+     [
+      "32周",
+      45
+     ]
+    ]
+   }
+  },
+  "港股": {
+   "indices": [
+    {
+     "symbol": "^HSI",
+     "vs_ma60": -5.49,
+     "chg5d": 1.39,
+     "last": 22536.62,
+     "vs_ma20": -2.79,
+     "chg20d": -9.12,
+     "vol_ratio": 1.01,
+     "trend": "📉 空头排列",
+     "name": "恒生指数",
+     "chg1d": -0.56
+    },
+    {
+     "symbol": "3033.HK",
+     "vs_ma60": -12.34,
+     "chg5d": 3.98,
+     "last": 3.45,
+     "vs_ma20": -5.88,
+     "chg20d": -10.59,
+     "vol_ratio": 1.24,
+     "trend": "📉 空头排列",
+     "name": "恒生科技(ETF代理)",
+     "chg1d": -1.94
+    }
+   ],
+   "sectors": [
+    {
+     "symbol": "3033.HK",
+     "vs_ma60": -12.34,
+     "chg5d": 3.98,
+     "heat": 64,
+     "last": 3.45,
+     "vs_ma20": -5.88,
+     "chg20d": -10.59,
+     "vol_ratio": 1.24,
+     "trend": "📉 空头排列",
+     "name": "恒生科技",
+     "chg1d": -1.94
+    }
+   ],
+   "temperature": {
+    "vol_heat": 69,
+    "temp": 22,
+    "label": "🔵 冰点",
+    "breadth": 0,
+    "momentum": 77,
+    "trend": 0,
+    "verdict": "🧊 情绪冰点·恐慌杀跌接近弹药区（属正常调整非见顶，核心层分批备弹、不追杀）"
+   },
+   "turn_risk": {
+    "ver": "v2",
+    "bottom_opp": 60,
+    "text": "顶部转向风险 低(0/100) ｜ 底部转机信号 高(60/100)｜顶部特征0/7·底部特征3/7",
+    "top_risk": 0
+   },
+   "l3": {
+    "name": "恒生指数",
+    "stage": "趋势转弱",
+    "action": "观察",
+    "probs": [
+     [
+      "2周",
+      44
+     ],
+     [
+      "4周",
+      29
+     ],
+     [
+      "8周",
+      32
+     ],
+     [
+      "16周",
+      22
+     ],
+     [
+      "32周",
+      22
+     ]
+    ]
    }
   }
  }
