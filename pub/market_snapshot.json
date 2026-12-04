@@ -1,234 +1,234 @@
 {
  "schema_version": "v88.snapshot.public/1.0",
- "snapshot_id": "snap-1508e6cac68f1157",
- "generated_at": "2026-11-19 00:40",
+ "snapshot_id": "snap-b8b7e121c2a5bc95",
+ "generated_at": "2026-12-05 02:10",
  "private_redacted": true,
  "selection_authority": "market_context_only; no stock recommendation authority",
  "markets": {
   "美股": {
    "indices": [
     {
-     "vol_ratio": 0.86,
-     "trend": "📉 空头排列",
-     "vs_ma20": -3.17,
-     "chg5d": -2.4,
-     "symbol": "^GSPC",
-     "vs_ma60": -4.18,
-     "chg20d": -4.82,
+     "vs_ma20": 0.61,
+     "vol_ratio": 0.96,
      "name": "标普500",
-     "chg1d": -1.03,
-     "last": 7340.53
+     "last": 7405.98,
+     "trend": "🔄 震荡偏强",
+     "chg20d": -3.68,
+     "chg5d": 3.11,
+     "symbol": "^GSPC",
+     "vs_ma60": -2.34,
+     "chg1d": 0.06
     },
     {
-     "vol_ratio": 1.09,
-     "trend": "📉 空头排列",
-     "vs_ma20": -4.55,
-     "chg5d": -2.94,
-     "symbol": "^IXIC",
-     "vs_ma60": -7.43,
-     "chg20d": -7.93,
+     "vs_ma20": 1.27,
+     "vol_ratio": 0.93,
      "name": "纳斯达克",
-     "chg1d": -0.74,
-     "last": 24328.38
+     "last": 24773.02,
+     "trend": "🔄 震荡偏强",
+     "chg20d": -3.74,
+     "chg5d": 5.03,
+     "symbol": "^IXIC",
+     "vs_ma60": -4.25,
+     "chg1d": 0.34
     },
     {
-     "vol_ratio": 1.23,
-     "trend": "🔄 震荡偏弱",
-     "vs_ma20": -2.7,
-     "chg5d": -2.82,
-     "symbol": "^DJI",
-     "vs_ma60": -2.63,
-     "chg20d": -3.31,
+     "vs_ma20": 0.39,
+     "vol_ratio": 0.8,
      "name": "道琼斯",
-     "chg1d": -1.64,
-     "last": 50759.42
+     "last": 51156.87,
+     "trend": "🔄 震荡偏强",
+     "chg20d": -4.12,
+     "chg5d": 1.94,
+     "symbol": "^DJI",
+     "vs_ma60": -0.82,
+     "chg1d": -0.2
     }
    ],
    "sectors": [
     {
-     "vol_ratio": 1.0,
-     "trend": "📉 空头排列",
-     "vs_ma20": -7.49,
-     "chg5d": -3.34,
-     "heat": 38,
-     "symbol": "XLK",
-     "vs_ma60": -12.21,
-     "chg20d": -11.96,
+     "vs_ma20": 1.86,
+     "vol_ratio": 0.71,
      "name": "科技",
-     "chg1d": -0.91,
-     "last": 163.26
-    },
-    {
-     "vol_ratio": 0.74,
+     "last": 167.09,
      "trend": "🔄 震荡偏强",
-     "vs_ma20": 0.18,
-     "chg5d": -2.32,
-     "heat": 31,
-     "symbol": "XLC",
-     "vs_ma60": -3.92,
-     "chg20d": -4.47,
+     "chg20d": -5.33,
+     "chg5d": 7.25,
+     "symbol": "XLK",
+     "vs_ma60": -7.91,
+     "chg1d": 1.84,
+     "heat": 49
+    },
+    {
+     "vs_ma20": 2.01,
+     "vol_ratio": 0.71,
      "name": "通信",
-     "chg1d": -1.46,
-     "last": 105.26
+     "last": 108.63,
+     "trend": "🔄 震荡偏强",
+     "chg20d": 3.5,
+     "chg5d": 3.08,
+     "symbol": "XLC",
+     "vs_ma60": 0.07,
+     "chg1d": -1.75,
+     "heat": 44
     },
     {
-     "vol_ratio": 0.85,
-     "trend": "🔄 震荡偏弱",
-     "vs_ma20": -0.43,
-     "chg5d": -3.26,
-     "heat": 37,
-     "symbol": "XLY",
-     "vs_ma60": 2.53,
-     "chg20d": 1.39,
-     "name": "可选消费",
-     "chg1d": -0.89,
-     "last": 117.1
-    },
-    {
-     "vol_ratio": 0.89,
-     "trend": "📈 多头排列",
-     "vs_ma20": 1.69,
-     "chg5d": 0.47,
-     "heat": 47,
-     "symbol": "XLP",
-     "vs_ma60": 6.75,
-     "chg20d": 4.23,
-     "name": "必选消费",
-     "chg1d": -1.23,
-     "last": 91.46
-    },
-    {
-     "vol_ratio": 0.97,
-     "trend": "🔄 震荡偏弱",
-     "vs_ma20": -0.38,
-     "chg5d": -2.09,
-     "heat": 45,
-     "symbol": "XLF",
-     "vs_ma60": 1.5,
-     "chg20d": 2.42,
-     "name": "金融",
-     "chg1d": -1.91,
-     "last": 57.07
-    },
-    {
-     "vol_ratio": 0.77,
-     "trend": "📈 多头排列",
-     "vs_ma20": 0.39,
-     "chg5d": -1.93,
-     "heat": 36,
-     "symbol": "XLV",
-     "vs_ma60": 5.91,
-     "chg20d": 3.01,
-     "name": "医疗",
-     "chg1d": -1.41,
-     "last": 185.24
-    },
-    {
-     "vol_ratio": 0.69,
-     "trend": "🔄 震荡偏弱",
-     "vs_ma20": -3.61,
-     "chg5d": 1.85,
-     "heat": 37,
-     "symbol": "XLE",
-     "vs_ma60": -1.96,
-     "chg20d": -6.78,
-     "name": "能源",
-     "chg1d": -0.52,
-     "last": 63.36
-    },
-    {
-     "vol_ratio": 0.85,
-     "trend": "📉 空头排列",
-     "vs_ma20": -1.74,
-     "chg5d": -2.36,
-     "heat": 38,
-     "symbol": "XLI",
-     "vs_ma60": -2.9,
-     "chg20d": -1.23,
-     "name": "工业",
-     "chg1d": -0.55,
-     "last": 164.75
-    },
-    {
+     "vs_ma20": 1.6,
      "vol_ratio": 0.81,
-     "trend": "🔄 震荡偏弱",
-     "vs_ma20": -2.67,
-     "chg5d": -3.8,
-     "heat": 33,
-     "symbol": "XLB",
-     "vs_ma60": -0.58,
-     "chg20d": -0.76,
-     "name": "材料",
-     "chg1d": -1.22,
-     "last": 50.84
-    },
-    {
-     "vol_ratio": 0.72,
+     "name": "可选消费",
+     "last": 120.77,
      "trend": "📈 多头排列",
-     "vs_ma20": 0.31,
-     "chg5d": -0.71,
-     "heat": 37,
-     "symbol": "XLU",
-     "vs_ma60": 3.39,
-     "chg20d": 3.68,
-     "name": "公用事业",
-     "chg1d": -1.59,
-     "last": 43.42
+     "chg20d": -1.28,
+     "chg5d": 2.79,
+     "symbol": "XLY",
+     "vs_ma60": 5.22,
+     "chg1d": -0.49,
+     "heat": 46
     },
     {
-     "vol_ratio": 0.69,
+     "vs_ma20": 0.44,
+     "vol_ratio": 0.83,
+     "name": "必选消费",
+     "last": 91.7,
+     "trend": "📈 多头排列",
+     "chg20d": -0.26,
+     "chg5d": -0.65,
+     "symbol": "XLP",
+     "vs_ma60": 5.51,
+     "chg1d": 0.03,
+     "heat": 40
+    },
+    {
+     "vs_ma20": -0.81,
+     "vol_ratio": 0.75,
+     "name": "金融",
+     "last": 56.6,
      "trend": "🔄 震荡偏弱",
-     "vs_ma20": -0.01,
-     "chg5d": -2.22,
-     "heat": 32,
-     "symbol": "XLRE",
-     "vs_ma60": 1.9,
-     "chg20d": 2.86,
+     "chg20d": -4.39,
+     "chg5d": 0.16,
+     "symbol": "XLF",
+     "vs_ma60": 1.09,
+     "chg1d": -1.07,
+     "heat": 37
+    },
+    {
+     "vs_ma20": -0.91,
+     "vol_ratio": 0.85,
+     "name": "医疗",
+     "last": 182.52,
+     "trend": "🔄 震荡偏弱",
+     "chg20d": -3.76,
+     "chg5d": -0.63,
+     "symbol": "XLV",
+     "vs_ma60": 3.18,
+     "chg1d": -0.72,
+     "heat": 40
+    },
+    {
+     "vs_ma20": 0.97,
+     "vol_ratio": 0.74,
+     "name": "能源",
+     "last": 62.83,
+     "trend": "🔄 震荡偏强",
+     "chg20d": -1.09,
+     "chg5d": 3.17,
+     "symbol": "XLE",
+     "vs_ma60": -2.26,
+     "chg1d": -1.27,
+     "heat": 44
+    },
+    {
+     "vs_ma20": 3.87,
+     "vol_ratio": 0.83,
+     "name": "工业",
+     "last": 172.3,
+     "trend": "🔄 震荡偏强",
+     "chg20d": 1.68,
+     "chg5d": 5.74,
+     "symbol": "XLI",
+     "vs_ma60": 2.67,
+     "chg1d": 0.83,
+     "heat": 54
+    },
+    {
+     "vs_ma20": 1.47,
+     "vol_ratio": 0.87,
+     "name": "材料",
+     "last": 52.2,
+     "trend": "📈 多头排列",
+     "chg20d": -3.15,
+     "chg5d": 1.93,
+     "symbol": "XLB",
+     "vs_ma60": 2.68,
+     "chg1d": 1.24,
+     "heat": 46
+    },
+    {
+     "vs_ma20": 2.28,
+     "vol_ratio": 0.82,
+     "name": "公用事业",
+     "last": 44.65,
+     "trend": "📈 多头排列",
+     "chg20d": 2.38,
+     "chg5d": 2.38,
+     "symbol": "XLU",
+     "vs_ma60": 5.87,
+     "chg1d": 0.34,
+     "heat": 47
+    },
+    {
+     "vs_ma20": 0.1,
+     "vol_ratio": 0.93,
      "name": "房地产",
-     "chg1d": -1.49,
-     "last": 43.59
+     "last": 43.89,
+     "trend": "📈 多头排列",
+     "chg20d": -2.73,
+     "chg5d": 0.07,
+     "symbol": "XLRE",
+     "vs_ma60": 2.79,
+     "chg1d": 0.23,
+     "heat": 45
     }
    ],
    "temperature": {
-    "verdict": "🧊 情绪冰点·地量磨底（等企稳信号再动，不逆势加主题）",
-    "breadth": 36,
-    "label": "🔵 冰点",
-    "trend": 0,
-    "temp": 25,
-    "vol_heat": 59,
-    "momentum": 23
+    "temp": 64,
+    "breadth": 82,
+    "verdict": "🟡 中性震荡·跟随主线轮动",
+    "label": "🟢 偏暖",
+    "trend": 50,
+    "momentum": 84,
+    "vol_heat": 34
    },
    "turn_risk": {
-    "top_risk": 10,
+    "top_risk": 12,
+    "bottom_opp": 35,
     "ver": "v2",
-    "text": "顶部转向风险 低(10/100) ｜ 底部转机信号 高(60/100)｜顶部特征1/7·底部特征3/7",
-    "bottom_opp": 60
+    "text": "顶部转向风险 低(12/100) ｜ 底部转机信号 中(35/100)｜顶部特征0/7·底部特征1/7"
    },
    "l3": {
-    "name": "标普500",
-    "stage": "破位下跌",
     "probs": [
      [
       "2周",
-      39
+      49
      ],
      [
       "4周",
-      36
+      41
      ],
      [
       "8周",
-      34
+      32
      ],
      [
       "16周",
-      39
+      33
      ],
      [
       "32周",
-      52
+      46
      ]
     ],
+    "name": "标普500",
+    "stage": "破位下跌",
     "action": "观察"
    }
   }
