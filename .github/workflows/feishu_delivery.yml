@@ -22,6 +22,7 @@ permissions:
   contents: read
 jobs:
   deliver:
+    if: ${{ vars.V88_FEISHU_SENDER == 'github' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     concurrency:
